@@ -1,0 +1,1 @@
+<?php namespace App\Models; use CodeIgniter\Model; class KontakModel extends Model { protected $table = 'Kontak'; protected $primaryKey = 'id_kontak'; protected $allowedFields = ['id_profil', 'nama_kontak', 'keterangan_kontak', 'url_kontak']; }

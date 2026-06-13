@@ -1,0 +1,2 @@
+<h2>Edit Banner</h2><div class="card shadow-sm border-0 p-4 mt-3"><form action="/admin/banner/update/<?= $row['id_banner'] ?>" method="post">
+    <div class="mb-3"><label class="fw-bold">Nama File Gambar Banner</label><input type="text" name="gambar" class="form-control" value="<?= esc($row['gambar']) ?>" required></div><button type="submit" class="btn btn-success"><i class="bi bi-save me-1"></i>Update Data</button> <a href="/admin/banner" class="btn btn-secondary">Batal</a></form></div>

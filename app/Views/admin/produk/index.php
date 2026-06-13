@@ -1,0 +1,7 @@
+<div class="d-flex justify-content-between align-items-center mb-3"><h2>Data Produk</h2><a href="/admin/produk/create" class="btn btn-primary"><i class="bi bi-plus-circle me-1"></i>Tambah Produk</a></div>
+<?php if(session()->getFlashdata('error')): ?><div class="alert alert-danger"><?= session()->getFlashdata('error') ?></div><?php endif; ?>
+<div class="card shadow-sm border-0"><div class="card-body"><table class="table table-striped table-hover"><thead><tr class="table-dark"><th>ID</th><th>Nama Produk</th><th>Harga</th><th>Berat</th><th width="150" class="text-center">Aksi</th></tr></thead><tbody>
+<?php foreach($produks as $p): ?><tr><td><?= $p['id_produk'] ?></td><td class="fw-bold"><?= esc($p['nama_produk']) ?></td><td>Rp <?= number_format($p['harga'], 0, ',', '.') ?></td><td><?= esc($p['berat']) ?> gr</td><td class="text-center">
+<a href="/admin/produk/edit/<?= $p['id_produk'] ?>" class="btn btn-warning btn-sm" title="Edit"><i class="bi bi-pencil"></i></a> 
+<a href="/admin/produk/delete/<?= $p['id_produk'] ?>" class="btn btn-danger btn-sm" onclick="return confirm('Yakin ingin menghapus produk ini?')" title="Hapus"><i class="bi bi-trash"></i></a>
+</td></tr><?php endforeach; ?></tbody></table></div></div>

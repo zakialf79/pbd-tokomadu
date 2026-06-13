@@ -1,0 +1,13 @@
+CRITICAL - 2026-06-12 20:40:47 --> Request URI segment is out of range: "1"
+in SYSTEMPATH\HTTP\URI.php on line 550.
+ 1 SYSTEMPATH\HTTP\URI.php(550): CodeIgniter\HTTP\Exceptions\HTTPException::forURISegmentOutOfRange(1)
+ 2 APPPATH\Views\layout\footer.php(42): CodeIgniter\HTTP\URI->getSegment(1)
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\tokomadu\\app\\Views\\layout\\footer.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1174): CodeIgniter\View\View->render('layout/footer', [], true)
+ 6 APPPATH\Controllers\Home.php(29): view('layout/footer')
+ 7 SYSTEMPATH\CodeIgniter.php(932): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(366): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('C:\\xampp\\htdocs\\tokomadu\\public\\index.php')

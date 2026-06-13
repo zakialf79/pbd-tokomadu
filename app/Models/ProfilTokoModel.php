@@ -1,0 +1,1 @@
+<?php namespace App\Models; use CodeIgniter\Model; class ProfilTokoModel extends Model { protected $table = 'Profil_Toko'; protected $primaryKey = 'id_profil'; protected $allowedFields = ['tentang_toko', 'alamat', 'warna_header', 'warna_footer']; }

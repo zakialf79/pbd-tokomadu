@@ -1,0 +1,2 @@
+<h2>Edit Kategori</h2><div class="card shadow-sm border-0 p-4 mt-3"><form action="/admin/kategori/update/<?= $row['id_kategori'] ?>" method="post">
+    <div class="mb-3"><label class="fw-bold">Nama Kategori Baru</label><input type="text" name="jenis_kategori" class="form-control" value="<?= esc($row['jenis_kategori']) ?>" required></div><button type="submit" class="btn btn-success"><i class="bi bi-save me-1"></i>Update Data</button> <a href="/admin/kategori" class="btn btn-secondary">Batal</a></form></div>

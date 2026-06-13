@@ -1,0 +1,5 @@
+<h2>Edit Keunggulan</h2><div class="card shadow-sm border-0 p-4 mt-3"><form action="/admin/keunggulan/update/<?= $row['id_keunggulan'] ?>" method="post">
+<div class="mb-3"><label class="fw-bold">Judul Keunggulan</label><input type="text" name="judul" class="form-control" value="<?= esc($row['judul']) ?>" required></div>
+<div class="mb-3"><label class="fw-bold">Deskripsi Singkat</label><textarea name="deskripsi" class="form-control" rows="2" required><?= esc($row['deskripsi']) ?></textarea></div>
+<div class="mb-3"><label class="fw-bold text-success">Nama File Gambar Icon</label><input type="text" name="icon" class="form-control" value="<?= esc($row['icon']) ?>" required></div>
+<button type="submit" class="btn btn-success"><i class="bi bi-save me-1"></i>Update Data</button> <a href="/admin/keunggulan" class="btn btn-secondary">Batal</a></form></div>

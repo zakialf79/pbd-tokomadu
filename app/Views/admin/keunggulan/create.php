@@ -1,0 +1,5 @@
+<h2>Tambah Keunggulan</h2><div class="card shadow-sm border-0 p-4 mt-3"><form action="/admin/keunggulan/store" method="post">
+<div class="mb-3"><label class="fw-bold">Judul Keunggulan</label><input type="text" name="judul" class="form-control" required></div>
+<div class="mb-3"><label class="fw-bold">Deskripsi Singkat</label><textarea name="deskripsi" class="form-control" rows="2" required></textarea></div>
+<div class="mb-3"><label class="fw-bold text-success">Nama File Gambar Icon (Misal: icon_wa.png)</label><input type="text" name="icon" class="form-control" placeholder="Pastikan gambar ada di folder assets/images/" required></div>
+<button type="submit" class="btn btn-success"><i class="bi bi-save me-1"></i>Simpan Data</button> <a href="/admin/keunggulan" class="btn btn-secondary">Batal</a></form></div>

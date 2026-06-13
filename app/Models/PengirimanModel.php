@@ -1,0 +1,1 @@
+<?php namespace App\Models; use CodeIgniter\Model; class PengirimanModel extends Model { protected $table = 'Pengiriman'; protected $primaryKey = 'id_pengiriman'; protected $allowedFields = ['metode_pengiriman', 'keterangan_pengiriman', 'logo']; }

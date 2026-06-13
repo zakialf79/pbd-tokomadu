@@ -1,0 +1,5 @@
+<h2>Edit Data Pelanggan</h2><div class="card shadow-sm border-0 p-4 mt-3"><form action="/admin/pelanggan/update/<?= $row['id_pelanggan'] ?>" method="post">
+<div class="mb-3"><label class="fw-bold">Nama Lengkap</label><input type="text" name="nama_pelanggan" class="form-control" value="<?= esc($row['nama_pelanggan']) ?>" required></div>
+<div class="mb-3"><label class="fw-bold">No. Telepon / WhatsApp</label><input type="text" name="no_telepon" class="form-control" value="<?= esc($row['no_telepon']) ?>" required></div>
+<div class="mb-3"><label class="fw-bold">Alamat Lengkap</label><textarea name="alamat_pelanggan" class="form-control" rows="3" required><?= esc($row['alamat_pelanggan']) ?></textarea></div>
+<button type="submit" class="btn btn-success"><i class="bi bi-save me-1"></i>Update Data</button> <a href="/admin/pelanggan" class="btn btn-secondary">Batal</a></form></div>

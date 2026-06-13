@@ -1,0 +1,1 @@
+<?php namespace App\Models; use CodeIgniter\Model; class PesananModel extends Model { protected $table = 'Pesanan'; protected $primaryKey = 'id_pesanan'; protected $allowedFields = ['id_pelanggan', 'id_pengiriman', 'id_pembayaran', 'catatan_pesanan', 'total_pesanan', 'berat', 'status']; }

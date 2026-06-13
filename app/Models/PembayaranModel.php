@@ -1,0 +1,1 @@
+<?php namespace App\Models; use CodeIgniter\Model; class PembayaranModel extends Model { protected $table = 'Pembayaran'; protected $primaryKey = 'id_pembayaran'; protected $allowedFields = ['metode_pembayaran', 'keterangan_pembayaran', 'logo']; }
